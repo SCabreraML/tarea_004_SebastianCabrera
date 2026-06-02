@@ -1,0 +1,47 @@
+{
+  "info": {
+    "_postman_id": "ce0ccb0b-682a-422a-81f2-5e996bca469f",
+    "name": "STUDENTS",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "55286028",
+    "_collection_link": "https://go.postman.co/collection/55286028-ce0ccb0b-682a-422a-81f2-5e996bca469f?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "POST1",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"name\": \"Ana Torres\",\r\n  \"email\": \"ana.torres@email.com\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8787/students",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8787",
+          "path": [
+            "students"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "GET",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": []
+    }
+  ]
+}
